@@ -37,7 +37,7 @@ Prefixo `/bands`:
 | GET    | `/findById/:id`  | Busca uma banda pelo ID                                           |
 | POST   | `/add`           | Cadastra uma nova banda (`{ "name": string }`)                    |
 | DELETE | `/delete/:id`    | Remove uma banda                                                  |
-| GET    | `/scraping/:id`  | Dispara o scraping das músicas/letras da banda e gera as estatísticas |
+| POST   | `/scraping/:id`  | Dispara o scraping das músicas/letras da banda e gera as estatísticas |
 | GET    | `/details/:id`   | Retorna os detalhes de uma banda                                  |
 | GET    | `/stats/:id`     | Retorna o resumo de palavras e o top 10 mais frequentes da banda   |
 
